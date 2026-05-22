@@ -1,0 +1,63 @@
+name: Smart IIoT
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - "feature/**"
+  pull_request:
+
+jobs:
+  repository-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check root project files
+        run: |
+          test -f README.md
+          test -f LICENSE
+          test -f CHANGELOG.md
+          test -f CONTRIBUTING.md
+          test -f .gitignore
+
+  documentation-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check documentation entry files
+        run: |
+          test -f docs/AMT_index.md
+          test -f docs/setup/AMT_workspace_setup.md
+          test -f docs/architecture/AMT_system_architecture.md
+          test -f docs/hardware/AMT_hardware_overview.md
+          test -f docs/firmware/AMT_stm32_f446re_main_controller.md
+          test -f docs/firmware/AMT_nrf52840_ble_bridge.md
+          test -f docs/protocols/AMT_modbus_rtu.md
+          test -f docs/protocols/AMT_classic_can.md
+          test -f docs/protocols/AMT_ble_protocol.md
+          test -f docs/gateway/AMT_raspberry_pi_gateway.md
+          test -f docs/hmi/AMT_qt_qml_dashboard.md
+          test -f docs/grafana/AMT_influxdb_grafana.md
+          test -f docs/ota/AMT_firmware_update_over_air.md
+          test -f docs/testing/AMT_test_plan.md
+          test -f docs/troubleshooting/AMT_common_issues.md
+
+  future-modules:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Planned checks
+        run: |
+          echo "STM32 firmware build: planned"
+          echo "nRF52840 BLE bridge build: planned"
+          echo "Raspberry Pi gateway tests: planned"
+          echo "Qt/QML dashboard validation: planned"
+          echo "InfluxDB and Grafana validation: planned"
+          echo "Firmware update package validation: planned"

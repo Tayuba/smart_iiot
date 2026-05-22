@@ -1,6 +1,6 @@
 # AMT Workspace Setup
 
-This note records how the Smart IIoT workspace is prepared on a development PC.
+The project can be clone and setup via this steps.
 
 ## 1. Clone the repository
 

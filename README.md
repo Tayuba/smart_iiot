@@ -50,3 +50,55 @@ Raspberry Pi Linux Gateway
         ├── Grafana
         ├── OTA Manager
         └── Diagnostics and Logs
+
+```
+# Documentation Map
+
+The Documentation for the various module can be found below:
+
+## Setup
+
+- [Workspace Setup](docs/setup/AMT_workspace_setup.md)
+
+## Architecture
+
+- [System Architecture](docs/architecture/AMT_system_architecture.md)
+
+## Hardware
+
+- [Hardware Overview](docs/hardware/AMT_hardware_overview.md)
+
+## Firmware
+
+- [STM32F446RE Main Controller](docs/firmware/AMT_stm32_f446re_main_controller.md)
+- [nRF52840 BLE Bridge](docs/firmware/AMT_nrf52840_ble_bridge.md)
+
+## Protocols
+
+- [Modbus RTU](docs/protocols/AMT_modbus_rtu.md)
+- [Classic CAN](docs/protocols/AMT_classic_can.md)
+- [BLE Protocol](docs/protocols/AMT_ble_protocol.md)
+
+## Gateway
+
+- [Raspberry Pi Gateway](docs/gateway/AMT_raspberry_pi_gateway.md)
+
+## HMI
+
+- [Qt/QML Dashboard](docs/hmi/AMT_qt_qml_dashboard.md)
+
+## Data Logging
+
+- [InfluxDB and Grafana](docs/grafana/AMT_influxdb_grafana.md)
+
+## Firmware Update
+
+- [Firmware Update Over Air](docs/ota/AMT_firmware_update_over_air.md)
+
+## Testing
+
+- [Test Plan](docs/testing/AMT_test_plan.md)
+
+## Troubleshooting
+
+- [Common Issues](docs/troubleshooting/AMT_common_issues.md)
